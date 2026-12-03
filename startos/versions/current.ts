@@ -3,17 +3,18 @@ import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 // Upstream has no tagged releases; the version is the date of the pinned
 // master commit (see UPDATING.md).
 export const current = VersionInfo.of({
-  version: '2026.8.24:4',
+  version: '2026.8.24:5',
   releaseNotes: {
-    en_US: "Fixes Nitter's health checks using more memory the longer it runs.",
+    en_US:
+      'Remove X Account Sessions removes the selected sessions as soon as you submit the form.',
     es_ES:
-      'Corrige que las comprobaciones de estado de Nitter usen más memoria cuanto más tiempo está en funcionamiento.',
+      'Eliminar sesiones de cuenta de X elimina las sesiones seleccionadas en cuanto envías el formulario.',
     de_DE:
-      'Behebt, dass die Statusprüfungen von Nitter umso mehr Speicher belegen, je länger es läuft.',
+      '„X-Konto-Sitzungen entfernen“ entfernt die ausgewählten Sitzungen, sobald du das Formular absendest.',
     pl_PL:
-      'Naprawia kontrole stanu Nitter, które zużywały tym więcej pamięci, im dłużej działał.',
+      '„Usuń sesje konta X” usuwa wybrane sesje od razu po wysłaniu formularza.',
     fr_FR:
-      "Corrige les vérifications d'état de Nitter qui utilisaient de plus en plus de mémoire à mesure qu'il fonctionnait.",
+      '« Supprimer des sessions de compte X » supprime les sessions sélectionnées dès que vous envoyez le formulaire.',
   },
   migrations: {
     up: async ({ effects }) => {},

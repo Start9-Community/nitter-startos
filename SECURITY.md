@@ -2,7 +2,8 @@
 
 This policy covers the Nitter StartOS package: the code in this repository, any patches it
 carries, and how it configures and runs Nitter. A vulnerability in Nitter itself belongs
-with its upstream project; follow upstream's own security policy.
+with its upstream project; email its maintainer privately at the address in
+[upstream's README](https://github.com/zedeus/nitter#contact).
 
 ## Reporting a vulnerability
 
