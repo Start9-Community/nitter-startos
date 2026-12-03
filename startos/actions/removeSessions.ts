@@ -37,9 +37,9 @@ export const removeSessions = sdk.Action.withInput(
   async ({ effects }) => ({
     name: i18n('Remove X Account Sessions'),
     description: i18n(
-      'Remove stored X account sessions, e.g. after revoking a session or deleting the account. Nitter cannot fetch any data without at least one session.',
+      'Remove stored X account sessions, e.g. after revoking a session or deleting the account.',
     ),
-    warning: null,
+    warning: i18n('Nitter cannot fetch any data without at least one session.'),
     allowedStatuses: 'any',
     group: null,
     visibility: 'enabled',
